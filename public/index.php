@@ -15,6 +15,7 @@ function post_str(string $key): string
     return is_string($v) ? trim($v) : '';
 }
 
+
 $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
 $values = ['name' => '', 'email' => '', 'message' => ''];
 $errors = [];
